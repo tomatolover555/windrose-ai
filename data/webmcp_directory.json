@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T12:44:41.385Z",
+  "updated_at": "2026-11-30T13:51:13.753Z",
   "items": [
     {
       "domain": "-4-38b2ac.svg",
@@ -435,7 +435,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 72,
+      "fail_streak": 73,
       "evidence": [
         {
           "kind": "github_hit",
@@ -443,7 +443,7 @@
           "url": "https://github.com/forter/agentic-readiness-guide"
         }
       ],
-      "last_checked": "2026-11-09T11:35:59.248Z",
+      "last_checked": "2026-11-30T13:44:15.686Z",
       "last_seen": "2026-07-14T05:40:35.285Z",
       "sponsored": false,
       "verification_available": true
@@ -1125,7 +1125,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 72,
+      "fail_streak": 73,
       "evidence": [
         {
           "kind": "github_hit",
@@ -1133,7 +1133,7 @@
           "url": "https://github.com/forter/agentic-readiness-guide"
         }
       ],
-      "last_checked": "2026-11-09T11:36:01.272Z",
+      "last_checked": "2026-11-30T13:44:17.596Z",
       "last_seen": "2026-07-14T05:40:37.488Z",
       "sponsored": false,
       "verification_available": true
@@ -1533,13 +1533,13 @@
       "domain": "127.0.0.1:8080",
       "name": "127.0.0.1:8080",
       "type": [],
-      "confidence": 60,
+      "confidence": 90,
       "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 3,
+      "fail_streak": 4,
       "evidence": [
         {
           "kind": "github_hit",
@@ -1550,9 +1550,14 @@
           "kind": "github_hit",
           "detail": "repo: ChromeDevTools/chrome-devtools-mcp",
           "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
         }
       ],
-      "last_checked": "2026-08-30T09:16:00.230Z",
+      "last_checked": "2026-11-30T13:44:19.472Z",
       "last_seen": "2026-06-16T09:03:53.057Z",
       "sponsored": false,
       "verification_available": true
@@ -4196,7 +4201,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 19,
+      "fail_streak": 20,
       "evidence": [
         {
           "kind": "github_hit",
@@ -4204,7 +4209,7 @@
           "url": "https://github.com/yigitkonur/awesome-webmcp"
         }
       ],
-      "last_checked": "2026-11-09T11:36:17.264Z",
+      "last_checked": "2026-11-30T13:44:21.377Z",
       "last_seen": "2026-07-04T06:29:18.709Z",
       "sponsored": false,
       "verification_available": true
@@ -4288,7 +4293,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 6,
+      "fail_streak": 7,
       "evidence": [
         {
           "kind": "github_hit",
@@ -4296,7 +4301,7 @@
           "url": "https://github.com/Cherry/placeholders.dev"
         }
       ],
-      "last_checked": "2026-11-09T11:36:19.333Z",
+      "last_checked": "2026-11-30T13:44:23.469Z",
       "last_seen": "2026-10-22T08:39:01.920Z",
       "sponsored": false,
       "verification_available": true
@@ -6200,7 +6205,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 7,
+      "fail_streak": 8,
       "evidence": [
         {
           "kind": "github_hit",
@@ -6208,7 +6213,7 @@
           "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-10-26T08:58:22.786Z",
+      "last_checked": "2026-11-30T13:44:25.409Z",
       "last_seen": "2026-10-15T08:20:42.028Z",
       "sponsored": false,
       "verification_available": true
@@ -6481,7 +6486,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 146,
+      "fail_streak": 147,
       "evidence": [
         {
           "kind": "github_hit",
@@ -6494,7 +6499,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:15:39.905Z",
+      "last_checked": "2026-11-30T13:44:27.581Z",
       "last_seen": "2026-03-24T05:07:25.405Z",
       "sponsored": false,
       "verification_available": true
@@ -7325,7 +7330,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "evidence": [
         {
           "kind": "github_hit",
@@ -7333,7 +7338,7 @@
           "url": "https://github.com/vercel-labs/mcp-handler"
         }
       ],
-      "last_checked": "2026-11-09T11:36:57.348Z",
+      "last_checked": "2026-11-30T13:44:29.402Z",
       "last_seen": "2026-10-15T08:20:57.119Z",
       "sponsored": false,
       "verification_available": true
@@ -7993,7 +7998,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 146,
+      "fail_streak": 147,
       "evidence": [
         {
           "kind": "github_hit",
@@ -8006,7 +8011,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:15:43.734Z",
+      "last_checked": "2026-11-30T13:44:31.413Z",
       "last_seen": "2026-03-24T05:07:43.507Z",
       "sponsored": false,
       "verification_available": true
@@ -8496,10 +8501,10 @@
         {
           "type": "well_known",
           "url": "https://agentclientprotocol.com/.well-known/mcp.json",
-          "last_success": "2026-10-31T09:42:59.564Z"
+          "last_success": "2026-11-30T13:44:33.477Z"
         }
       ],
-      "last_verified_success": "2026-10-31T09:42:59.564Z",
+      "last_verified_success": "2026-11-30T13:44:33.477Z",
       "fail_streak": 0,
       "evidence": [
         {
@@ -8518,8 +8523,8 @@
           "url": "https://agentclientprotocol.com/"
         }
       ],
-      "last_checked": "2026-10-31T09:42:59.564Z",
-      "last_seen": "2026-10-31T09:42:59.564Z",
+      "last_checked": "2026-11-30T13:44:33.477Z",
+      "last_seen": "2026-11-30T13:44:33.477Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -8722,7 +8727,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 72,
+      "fail_streak": 73,
       "evidence": [
         {
           "kind": "github_hit",
@@ -8730,7 +8735,7 @@
           "url": "https://github.com/forter/agentic-readiness-guide"
         }
       ],
-      "last_checked": "2026-11-09T11:37:09.264Z",
+      "last_checked": "2026-11-30T13:44:35.708Z",
       "last_seen": "2026-07-14T05:41:07.509Z",
       "sponsored": false,
       "verification_available": true
@@ -9254,8 +9259,8 @@
       "type": [
         "webmcp"
       ],
-      "confidence": 100,
-      "status": "verified",
+      "confidence": 30,
+      "status": "unverified",
       "verification_status": "verified",
       "verification_method": "modelContext_detected",
       "proof": [
@@ -9279,7 +9284,7 @@
           "url": "https://agentpatterns.ai/"
         }
       ],
-      "last_checked": "2026-11-09T11:37:15.267Z",
+      "last_checked": "2026-11-30T13:44:37.390Z",
       "last_seen": "2026-11-09T11:37:15.267Z",
       "sponsored": false,
       "verification_available": true
@@ -9345,10 +9350,10 @@
         {
           "type": "well_known",
           "url": "https://agentrq.com/.well-known/mcp.json",
-          "last_success": "2026-10-31T09:43:09.506Z"
+          "last_success": "2026-11-30T13:44:39.440Z"
         }
       ],
-      "last_verified_success": "2026-10-31T09:43:09.506Z",
+      "last_verified_success": "2026-11-30T13:44:39.440Z",
       "fail_streak": 0,
       "evidence": [
         {
@@ -9367,8 +9372,8 @@
           "url": "https://agentrq.com/"
         }
       ],
-      "last_checked": "2026-10-31T09:43:09.506Z",
-      "last_seen": "2026-10-31T09:43:09.506Z",
+      "last_checked": "2026-11-30T13:44:39.440Z",
+      "last_seen": "2026-11-30T13:44:39.440Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -9617,9 +9622,14 @@
           "kind": "github_hit",
           "detail": "repo: bestagentkits/design-studio-ai",
           "url": "https://github.com/bestagentkits/design-studio-ai"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
         }
       ],
-      "last_checked": "2026-11-12T11:15:55.732Z",
+      "last_checked": "2026-11-30T13:44:41.496Z",
       "last_seen": "2026-02-16T05:12:43.361Z",
       "sponsored": false,
       "verification_available": true
@@ -11380,7 +11390,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 146,
+      "fail_streak": 147,
       "evidence": [
         {
           "kind": "github_hit",
@@ -11393,7 +11403,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:15:57.599Z",
+      "last_checked": "2026-11-30T13:44:43.405Z",
       "last_seen": "2026-03-24T05:07:53.498Z",
       "sponsored": false,
       "verification_available": true
@@ -11408,7 +11418,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 146,
+      "fail_streak": 147,
       "evidence": [
         {
           "kind": "github_hit",
@@ -11421,7 +11431,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:15:59.775Z",
+      "last_checked": "2026-11-30T13:44:45.483Z",
       "last_seen": "2026-03-24T05:07:55.515Z",
       "sponsored": false,
       "verification_available": true
@@ -11436,7 +11446,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 146,
+      "fail_streak": 147,
       "evidence": [
         {
           "kind": "github_hit",
@@ -11449,7 +11459,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:16:01.728Z",
+      "last_checked": "2026-11-30T13:44:47.485Z",
       "last_seen": "2026-03-24T05:07:57.525Z",
       "sponsored": false,
       "verification_available": true
@@ -12478,7 +12488,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:16:07.644Z",
+      "last_checked": "2026-11-30T13:44:49.547Z",
       "last_seen": "2026-02-16T05:12:52.998Z",
       "sponsored": false,
       "verification_available": true
@@ -12858,7 +12868,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 19,
+      "fail_streak": 20,
       "evidence": [
         {
           "kind": "github_hit",
@@ -12866,7 +12876,7 @@
           "url": "https://github.com/yigitkonur/awesome-webmcp"
         }
       ],
-      "last_checked": "2026-11-09T11:37:33.284Z",
+      "last_checked": "2026-11-30T13:44:51.416Z",
       "last_seen": "2026-07-04T06:30:45.099Z",
       "sponsored": false,
       "verification_available": true
@@ -14379,7 +14389,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 82,
+      "fail_streak": 83,
       "evidence": [
         {
           "kind": "github_hit",
@@ -14392,7 +14402,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:16:21.683Z",
+      "last_checked": "2026-11-30T13:44:53.414Z",
       "last_seen": "2026-07-21T06:08:03.551Z",
       "sponsored": false,
       "verification_available": true
@@ -14867,7 +14877,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 146,
+      "fail_streak": 147,
       "evidence": [
         {
           "kind": "github_hit",
@@ -14880,7 +14890,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:16:25.615Z",
+      "last_checked": "2026-11-30T13:44:55.528Z",
       "last_seen": "2026-03-24T05:08:25.011Z",
       "sponsored": false,
       "verification_available": true
@@ -15033,7 +15043,7 @@
           "url": "https://github.com/bestagentkits/design-studio-ai"
         }
       ],
-      "last_checked": "2026-11-12T11:16:27.735Z",
+      "last_checked": "2026-11-30T13:44:57.485Z",
       "last_seen": "2026-02-16T05:13:08.980Z",
       "sponsored": false,
       "verification_available": true
@@ -15122,7 +15132,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 111,
+      "fail_streak": 112,
       "evidence": [
         {
           "kind": "github_hit",
@@ -15130,7 +15140,7 @@
           "url": "https://github.com/WebMCP-org/chrome-devtools-quickstart"
         }
       ],
-      "last_checked": "2026-11-09T11:37:55.271Z",
+      "last_checked": "2026-11-30T13:44:59.391Z",
       "last_seen": "2026-02-20T05:02:46.920Z",
       "sponsored": false,
       "verification_available": true
@@ -15408,6 +15418,29 @@
       ],
       "last_checked": "2026-09-01T08:44:03.094Z",
       "last_seen": "2026-07-28T06:06:14.227Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "arrange.align",
+      "name": "arrange.align",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
+        }
+      ],
+      "last_checked": "2026-11-30T13:45:01.440Z",
+      "last_seen": "2026-11-30T13:45:01.440Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -16272,7 +16305,7 @@
       "domain": "attribution.md",
       "name": "attribution.md",
       "type": [],
-      "confidence": 60,
+      "confidence": 90,
       "status": "likely",
       "verification_status": "unverified",
       "verification_method": null,
@@ -16289,9 +16322,14 @@
           "kind": "github_hit",
           "detail": "repo: TheGreatAxios/faraday",
           "url": "https://github.com/TheGreatAxios/faraday"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
         }
       ],
-      "last_checked": "2026-11-12T11:16:35.743Z",
+      "last_checked": "2026-11-30T13:45:03.435Z",
       "last_seen": "2026-03-02T05:02:41.728Z",
       "sponsored": false,
       "verification_available": true
@@ -16447,7 +16485,7 @@
           "url": "https://github.com/forter/agentic-readiness-guide"
         }
       ],
-      "last_checked": "2026-11-09T11:38:01.301Z",
+      "last_checked": "2026-11-30T13:45:05.432Z",
       "last_seen": "2026-08-01T06:12:03.424Z",
       "sponsored": false,
       "verification_available": true
@@ -16951,7 +16989,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 13,
+      "fail_streak": 14,
       "evidence": [
         {
           "kind": "github_hit",
@@ -16959,7 +16997,7 @@
           "url": "https://github.com/vercel-labs/mcp-handler"
         }
       ],
-      "last_checked": "2026-11-09T11:38:17.299Z",
+      "last_checked": "2026-11-30T13:45:13.125Z",
       "last_seen": "2026-10-15T08:22:09.248Z",
       "sponsored": false,
       "verification_available": true
@@ -17408,7 +17446,7 @@
           "url": "https://github.com/webfuse-com/awesome-claude"
         }
       ],
-      "last_checked": "2026-11-09T11:38:19.177Z",
+      "last_checked": "2026-11-30T13:45:14.153Z",
       "last_seen": "2026-03-06T04:54:33.887Z",
       "sponsored": false,
       "verification_available": true
@@ -18277,7 +18315,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 212,
+      "fail_streak": 213,
       "evidence": [
         {
           "kind": "github_hit",
@@ -18535,7 +18573,7 @@
           "url": "https://github.com/sderosiaux/chrome-agent"
         }
       ],
-      "last_checked": "2026-11-12T11:16:43.922Z",
+      "last_checked": "2026-11-30T13:45:16.560Z",
       "last_seen": "2026-02-16T05:13:18.650Z",
       "sponsored": false,
       "verification_available": true
@@ -18938,12 +18976,12 @@
       "name": "base.yaml",
       "type": [],
       "confidence": 30,
-      "status": "unverified",
+      "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 2,
+      "fail_streak": 3,
       "evidence": [
         {
           "kind": "github_hit",
@@ -18951,7 +18989,7 @@
           "url": "https://github.com/agentrq/agentrq"
         }
       ],
-      "last_checked": "2026-10-31T09:44:31.614Z",
+      "last_checked": "2026-11-30T13:45:18.218Z",
       "last_seen": "2026-10-30T10:05:44.962Z",
       "sponsored": false,
       "verification_available": true
@@ -19173,7 +19211,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 27,
+      "fail_streak": 28,
       "evidence": [
         {
           "kind": "github_hit",
@@ -19186,7 +19224,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:16:47.644Z",
+      "last_checked": "2026-11-30T13:45:20.218Z",
       "last_seen": "2026-09-24T08:30:38.870Z",
       "sponsored": false,
       "verification_available": true
@@ -19201,7 +19239,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 27,
+      "fail_streak": 28,
       "evidence": [
         {
           "kind": "github_hit",
@@ -19214,7 +19252,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:16:49.755Z",
+      "last_checked": "2026-11-30T13:45:22.226Z",
       "last_seen": "2026-09-24T08:30:41.030Z",
       "sponsored": false,
       "verification_available": true
@@ -19390,7 +19428,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 111,
+      "fail_streak": 112,
       "evidence": [
         {
           "kind": "github_hit",
@@ -19398,7 +19436,7 @@
           "url": "https://github.com/WebMCP-org/chrome-devtools-quickstart"
         }
       ],
-      "last_checked": "2026-11-09T11:38:41.191Z",
+      "last_checked": "2026-11-30T13:45:24.258Z",
       "last_seen": "2026-02-20T05:03:02.901Z",
       "sponsored": false,
       "verification_available": true
@@ -19602,7 +19640,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 146,
+      "fail_streak": 147,
       "evidence": [
         {
           "kind": "github_hit",
@@ -19615,7 +19653,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:16:53.697Z",
+      "last_checked": "2026-11-30T13:45:26.196Z",
       "last_seen": "2026-03-24T05:09:06.980Z",
       "sponsored": false,
       "verification_available": true
@@ -19860,7 +19898,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 62,
+      "fail_streak": 63,
       "evidence": [
         {
           "kind": "github_hit",
@@ -19868,7 +19906,7 @@
           "url": "https://github.com/heyderekj/binky"
         }
       ],
-      "last_checked": "2026-10-19T08:57:17.892Z",
+      "last_checked": "2026-11-30T13:45:28.139Z",
       "last_seen": "2026-05-12T06:23:59.419Z",
       "sponsored": false,
       "verification_available": true
@@ -19883,7 +19921,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 62,
+      "fail_streak": 63,
       "evidence": [
         {
           "kind": "github_hit",
@@ -19891,7 +19929,7 @@
           "url": "https://github.com/heyderekj/binky"
         }
       ],
-      "last_checked": "2026-10-19T08:57:19.936Z",
+      "last_checked": "2026-11-30T13:45:30.224Z",
       "last_seen": "2026-05-12T06:24:01.272Z",
       "sponsored": false,
       "verification_available": true
@@ -19906,7 +19944,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 62,
+      "fail_streak": 63,
       "evidence": [
         {
           "kind": "github_hit",
@@ -19914,7 +19952,7 @@
           "url": "https://github.com/heyderekj/binky"
         }
       ],
-      "last_checked": "2026-10-19T08:57:22.003Z",
+      "last_checked": "2026-11-30T13:45:32.142Z",
       "last_seen": "2026-05-12T06:24:03.251Z",
       "sponsored": false,
       "verification_available": true
@@ -19929,7 +19967,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 62,
+      "fail_streak": 63,
       "evidence": [
         {
           "kind": "github_hit",
@@ -19937,7 +19975,7 @@
           "url": "https://github.com/heyderekj/binky"
         }
       ],
-      "last_checked": "2026-10-19T08:57:23.881Z",
+      "last_checked": "2026-11-30T13:45:34.141Z",
       "last_seen": "2026-05-12T06:24:05.244Z",
       "sponsored": false,
       "verification_available": true
@@ -19960,7 +19998,7 @@
           "url": "https://github.com/heyderekj/binky"
         }
       ],
-      "last_checked": "2026-10-19T08:57:25.931Z",
+      "last_checked": "2026-11-30T13:45:36.230Z",
       "last_seen": "2026-05-12T06:24:07.249Z",
       "sponsored": false,
       "verification_available": true
@@ -19979,10 +20017,10 @@
         {
           "type": "homepage",
           "url": "https://binkyfiles.com/",
-          "last_success": "2026-10-19T08:57:27.940Z"
+          "last_success": "2026-11-30T13:45:38.222Z"
         }
       ],
-      "last_verified_success": "2026-10-19T08:57:27.940Z",
+      "last_verified_success": "2026-11-30T13:45:38.222Z",
       "fail_streak": 0,
       "evidence": [
         {
@@ -19996,8 +20034,8 @@
           "url": "https://binkyfiles.com/"
         }
       ],
-      "last_checked": "2026-10-19T08:57:27.940Z",
-      "last_seen": "2026-10-19T08:57:27.940Z",
+      "last_checked": "2026-11-30T13:45:38.222Z",
+      "last_seen": "2026-11-30T13:45:38.222Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -20034,7 +20072,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 7,
+      "fail_streak": 8,
       "evidence": [
         {
           "kind": "github_hit",
@@ -20042,7 +20080,7 @@
           "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-10-26T09:00:01.475Z",
+      "last_checked": "2026-11-30T13:45:40.251Z",
       "last_seen": "2026-10-15T08:22:52.258Z",
       "sponsored": false,
       "verification_available": true
@@ -21874,7 +21912,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 24,
+      "fail_streak": 25,
       "evidence": [
         {
           "kind": "github_hit",
@@ -21887,7 +21925,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:16:55.649Z",
+      "last_checked": "2026-11-30T13:45:42.245Z",
       "last_seen": "2026-09-27T09:20:36.063Z",
       "sponsored": false,
       "verification_available": true
@@ -22293,7 +22331,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 76,
+      "fail_streak": 77,
       "evidence": [
         {
           "kind": "github_hit",
@@ -22316,7 +22354,7 @@
           "url": "https://github.com/yigitkonur/awesome-webmcp"
         }
       ],
-      "last_checked": "2026-11-09T11:38:51.070Z",
+      "last_checked": "2026-11-30T13:45:44.263Z",
       "last_seen": "2026-02-16T05:13:20.609Z",
       "sponsored": false,
       "verification_available": true
@@ -22558,7 +22596,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 7,
+      "fail_streak": 8,
       "evidence": [
         {
           "kind": "github_hit",
@@ -22566,7 +22604,7 @@
           "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-10-26T09:00:09.493Z",
+      "last_checked": "2026-11-30T13:45:46.225Z",
       "last_seen": "2026-10-15T08:22:57.268Z",
       "sponsored": false,
       "verification_available": true
@@ -23656,7 +23694,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 134,
+      "fail_streak": 135,
       "evidence": [
         {
           "kind": "github_hit",
@@ -23669,7 +23707,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:17:11.755Z",
+      "last_checked": "2026-11-30T13:45:48.159Z",
       "last_seen": "2026-03-24T05:09:34.904Z",
       "sponsored": false,
       "verification_available": true
@@ -24814,6 +24852,29 @@
       "verification_available": true
     },
     {
+      "domain": "build-web.sh",
+      "name": "build-web.sh",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
+        }
+      ],
+      "last_checked": "2026-11-30T13:45:50.235Z",
+      "last_seen": "2026-11-30T13:45:50.235Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
       "domain": "build-with-simplepdf.md",
       "name": "build-with-simplepdf.md",
       "type": [],
@@ -24823,7 +24884,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "evidence": [
         {
           "kind": "github_hit",
@@ -24831,7 +24892,7 @@
           "url": "https://github.com/SimplePDF/simplepdf-embed"
         }
       ],
-      "last_checked": "2026-11-09T11:39:05.196Z",
+      "last_checked": "2026-11-30T13:45:52.200Z",
       "last_seen": "2026-11-03T10:57:39.186Z",
       "sponsored": false,
       "verification_available": true
@@ -25504,7 +25565,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 13,
+      "fail_streak": 14,
       "evidence": [
         {
           "kind": "github_hit",
@@ -25512,7 +25573,7 @@
           "url": "https://github.com/vercel-labs/mcp-handler"
         }
       ],
-      "last_checked": "2026-11-09T11:39:13.105Z",
+      "last_checked": "2026-11-30T13:45:54.378Z",
       "last_seen": "2026-10-15T08:23:07.317Z",
       "sponsored": false,
       "verification_available": true
@@ -26061,7 +26122,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 7,
+      "fail_streak": 8,
       "evidence": [
         {
           "kind": "github_hit",
@@ -26069,7 +26130,7 @@
           "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-10-26T09:00:27.574Z",
+      "last_checked": "2026-11-30T13:45:56.233Z",
       "last_seen": "2026-10-15T08:23:09.358Z",
       "sponsored": false,
       "verification_available": true
@@ -26084,7 +26145,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 7,
+      "fail_streak": 8,
       "evidence": [
         {
           "kind": "github_hit",
@@ -26092,7 +26153,7 @@
           "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-10-26T09:00:29.489Z",
+      "last_checked": "2026-11-30T13:45:58.182Z",
       "last_seen": "2026-10-15T08:23:11.292Z",
       "sponsored": false,
       "verification_available": true
@@ -26784,7 +26845,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 19,
+      "fail_streak": 20,
       "evidence": [
         {
           "kind": "github_hit",
@@ -26792,7 +26853,7 @@
           "url": "https://github.com/yigitkonur/awesome-webmcp"
         }
       ],
-      "last_checked": "2026-11-09T11:39:39.142Z",
+      "last_checked": "2026-11-30T13:46:00.145Z",
       "last_seen": "2026-07-04T06:32:26.617Z",
       "sponsored": false,
       "verification_available": true
@@ -26937,7 +26998,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "evidence": [
         {
           "kind": "github_hit",
@@ -26945,7 +27006,7 @@
           "url": "https://github.com/SimplePDF/simplepdf-embed"
         }
       ],
-      "last_checked": "2026-11-09T11:39:41.108Z",
+      "last_checked": "2026-11-30T13:46:02.144Z",
       "last_seen": "2026-11-03T10:58:01.080Z",
       "sponsored": false,
       "verification_available": true
@@ -27532,7 +27593,7 @@
           "url": "https://github.com/agentcathq/webmcp-react"
         }
       ],
-      "last_checked": "2026-11-09T11:39:47.293Z",
+      "last_checked": "2026-11-30T13:46:04.303Z",
       "last_seen": "2026-02-16T05:13:34.671Z",
       "sponsored": false,
       "verification_available": true
@@ -28019,7 +28080,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 134,
+      "fail_streak": 135,
       "evidence": [
         {
           "kind": "github_hit",
@@ -28032,7 +28093,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:17:41.671Z",
+      "last_checked": "2026-11-30T13:46:06.331Z",
       "last_seen": "2026-03-24T05:10:07.095Z",
       "sponsored": false,
       "verification_available": true
@@ -28047,7 +28108,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 134,
+      "fail_streak": 135,
       "evidence": [
         {
           "kind": "github_hit",
@@ -28060,7 +28121,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:17:43.767Z",
+      "last_checked": "2026-11-30T13:46:08.161Z",
       "last_seen": "2026-03-24T05:10:09.026Z",
       "sponsored": false,
       "verification_available": true
@@ -28351,7 +28412,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 105,
+      "fail_streak": 106,
       "evidence": [
         {
           "kind": "github_hit",
@@ -28359,7 +28420,7 @@
           "url": "https://github.com/WebMCP-org/chrome-devtools-quickstart"
         }
       ],
-      "last_checked": "2026-11-09T11:39:56.002Z",
+      "last_checked": "2026-11-30T13:46:10.176Z",
       "last_seen": "2026-02-20T05:03:25.018Z",
       "sponsored": false,
       "verification_available": true
@@ -28699,7 +28760,7 @@
           "url": "https://github.com/agentrq/agentrq"
         }
       ],
-      "last_checked": "2026-11-12T11:17:55.611Z",
+      "last_checked": "2026-11-30T13:46:12.164Z",
       "last_seen": "2026-02-16T05:13:36.831Z",
       "sponsored": false,
       "verification_available": true
@@ -29181,7 +29242,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 17,
+      "fail_streak": 18,
       "evidence": [
         {
           "kind": "github_hit",
@@ -29199,7 +29260,7 @@
           "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-11-09T11:40:09.874Z",
+      "last_checked": "2026-11-30T13:46:14.265Z",
       "last_seen": "2026-07-04T06:32:50.648Z",
       "sponsored": false,
       "verification_available": true
@@ -29702,7 +29763,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 130,
+      "fail_streak": 131,
       "evidence": [
         {
           "kind": "github_hit",
@@ -29715,7 +29776,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:18:07.658Z",
+      "last_checked": "2026-11-30T13:46:16.243Z",
       "last_seen": "2026-03-24T05:10:24.892Z",
       "sponsored": false,
       "verification_available": true
@@ -29799,7 +29860,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 70,
+      "fail_streak": 71,
       "evidence": [
         {
           "kind": "github_hit",
@@ -29852,7 +29913,7 @@
           "url": "https://github.com/choyiny/saasmail"
         }
       ],
-      "last_checked": "2026-11-12T11:18:09.653Z",
+      "last_checked": "2026-11-30T13:46:18.187Z",
       "last_seen": "2026-02-16T05:13:42.634Z",
       "sponsored": false,
       "verification_available": true
@@ -29995,8 +30056,8 @@
           "url": "https://github.com/choyiny/saasmail"
         }
       ],
-      "last_checked": "2026-11-12T11:18:11.618Z",
-      "last_seen": "2026-11-12T11:18:11.618Z",
+      "last_checked": "2026-11-30T13:46:20.149Z",
+      "last_seen": "2026-11-30T13:46:20.149Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -30216,21 +30277,26 @@
       "domain": "cli.md",
       "name": "cli.md",
       "type": [],
-      "confidence": 30,
-      "status": "unverified",
+      "confidence": 60,
+      "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 2,
+      "fail_streak": 3,
       "evidence": [
         {
           "kind": "github_hit",
           "detail": "repo: ChromeDevTools/chrome-devtools-mcp",
           "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
         }
       ],
-      "last_checked": "2026-08-30T09:19:34.306Z",
+      "last_checked": "2026-11-30T13:46:22.244Z",
       "last_seen": "2026-07-12T06:19:09.432Z",
       "sponsored": false,
       "verification_available": true
@@ -30682,7 +30748,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 13,
+      "fail_streak": 14,
       "evidence": [
         {
           "kind": "github_hit",
@@ -30690,7 +30756,7 @@
           "url": "https://github.com/vercel-labs/mcp-handler"
         }
       ],
-      "last_checked": "2026-11-09T11:40:18.019Z",
+      "last_checked": "2026-11-30T13:46:24.337Z",
       "last_seen": "2026-10-15T08:23:43.304Z",
       "sponsored": false,
       "verification_available": true
@@ -30723,7 +30789,7 @@
           "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-10-26T09:01:10.690Z",
+      "last_checked": "2026-11-30T13:46:26.252Z",
       "last_seen": "2026-02-17T05:07:09.022Z",
       "sponsored": false,
       "verification_available": true
@@ -31541,7 +31607,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 130,
+      "fail_streak": 131,
       "evidence": [
         {
           "kind": "github_hit",
@@ -31554,7 +31620,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:18:17.691Z",
+      "last_checked": "2026-11-30T13:46:28.161Z",
       "last_seen": "2026-03-24T05:10:49.014Z",
       "sponsored": false,
       "verification_available": true
@@ -31648,7 +31714,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:18:19.786Z",
+      "last_checked": "2026-11-30T13:46:30.171Z",
       "last_seen": "2026-02-20T05:03:37.066Z",
       "sponsored": false,
       "verification_available": true
@@ -31696,7 +31762,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 129,
+      "fail_streak": 130,
       "evidence": [
         {
           "kind": "github_hit",
@@ -31709,7 +31775,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:18:21.880Z",
+      "last_checked": "2026-11-30T13:46:32.363Z",
       "last_seen": "2026-03-24T05:10:55.044Z",
       "sponsored": false,
       "verification_available": true
@@ -32187,7 +32253,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 61,
+      "fail_streak": 62,
       "evidence": [
         {
           "kind": "github_hit",
@@ -32200,7 +32266,7 @@
           "url": "https://github.com/heyderekj/dinky"
         }
       ],
-      "last_checked": "2026-10-19T08:58:56.197Z",
+      "last_checked": "2026-11-30T13:46:34.243Z",
       "last_seen": "2026-05-12T06:26:06.237Z",
       "sponsored": false,
       "verification_available": true
@@ -32215,7 +32281,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 18,
+      "fail_streak": 19,
       "evidence": [
         {
           "kind": "github_hit",
@@ -32223,7 +32289,7 @@
           "url": "https://github.com/heyderekj/dinky"
         }
       ],
-      "last_checked": "2026-10-19T08:58:58.025Z",
+      "last_checked": "2026-11-30T13:46:36.178Z",
       "last_seen": "2026-06-22T09:25:36.782Z",
       "sponsored": false,
       "verification_available": true
@@ -32629,7 +32695,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 20,
+      "fail_streak": 21,
       "evidence": [
         {
           "kind": "github_hit",
@@ -32642,7 +32708,7 @@
           "url": "https://github.com/bestagentkits/design-studio-ai"
         }
       ],
-      "last_checked": "2026-11-12T11:18:31.803Z",
+      "last_checked": "2026-11-30T13:46:38.507Z",
       "last_seen": "2026-07-04T06:33:20.142Z",
       "sponsored": false,
       "verification_available": true
@@ -32703,7 +32769,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 7,
+      "fail_streak": 8,
       "evidence": [
         {
           "kind": "github_hit",
@@ -32711,7 +32777,7 @@
           "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-10-26T09:01:42.570Z",
+      "last_checked": "2026-11-30T13:46:48.149Z",
       "last_seen": "2026-10-15T08:24:20.846Z",
       "sponsored": false,
       "verification_available": true
@@ -33214,7 +33280,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 16,
+      "fail_streak": 17,
       "evidence": [
         {
           "kind": "github_hit",
@@ -33222,7 +33288,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:18:46.739Z",
+      "last_checked": "2026-11-30T13:46:49.252Z",
       "last_seen": "2026-10-08T10:42:37.467Z",
       "sponsored": false,
       "verification_available": true
@@ -33423,7 +33489,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "evidence": [
         {
           "kind": "github_hit",
@@ -33436,7 +33502,7 @@
           "url": "https://github.com/agentrq/agentrq"
         }
       ],
-      "last_checked": "2026-10-31T09:46:49.787Z",
+      "last_checked": "2026-11-30T13:46:51.161Z",
       "last_seen": "2026-07-12T06:20:06.062Z",
       "sponsored": false,
       "verification_available": true
@@ -34022,7 +34088,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 124,
+      "fail_streak": 125,
       "evidence": [
         {
           "kind": "github_hit",
@@ -34035,7 +34101,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:18:56.645Z",
+      "last_checked": "2026-11-30T13:46:53.164Z",
       "last_seen": "2026-03-24T05:11:12.959Z",
       "sponsored": false,
       "verification_available": true
@@ -34050,7 +34116,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 123,
+      "fail_streak": 124,
       "evidence": [
         {
           "kind": "github_hit",
@@ -34063,7 +34129,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:18:58.794Z",
+      "last_checked": "2026-11-30T13:46:55.250Z",
       "last_seen": "2026-03-24T05:11:15.008Z",
       "sponsored": false,
       "verification_available": true
@@ -34216,7 +34282,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 122,
+      "fail_streak": 123,
       "evidence": [
         {
           "kind": "github_hit",
@@ -34229,7 +34295,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:19:00.679Z",
+      "last_checked": "2026-11-30T13:46:57.225Z",
       "last_seen": "2026-03-27T05:25:48.835Z",
       "sponsored": false,
       "verification_available": true
@@ -34553,7 +34619,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 62,
+      "fail_streak": 63,
       "evidence": [
         {
           "kind": "github_hit",
@@ -34566,7 +34632,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:19:02.796Z",
+      "last_checked": "2026-11-30T13:46:59.253Z",
       "last_seen": "2026-07-21T06:11:33.678Z",
       "sponsored": false,
       "verification_available": true
@@ -34662,7 +34728,7 @@
           "url": "https://github.com/SandeepVashishtha/Eventra"
         }
       ],
-      "last_checked": "2026-11-12T11:19:04.711Z",
+      "last_checked": "2026-11-30T13:47:01.288Z",
       "last_seen": "2026-02-16T05:14:12.757Z",
       "sponsored": false,
       "verification_available": true
@@ -35172,7 +35238,7 @@
           "url": "https://github.com/agentrq/agentrq"
         }
       ],
-      "last_checked": "2026-11-12T11:19:06.658Z",
+      "last_checked": "2026-11-30T13:47:03.182Z",
       "last_seen": "2026-02-16T05:14:16.611Z",
       "sponsored": false,
       "verification_available": true
@@ -35419,7 +35485,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 121,
+      "fail_streak": 122,
       "evidence": [
         {
           "kind": "github_hit",
@@ -35432,7 +35498,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:19:12.752Z",
+      "last_checked": "2026-11-30T13:47:05.306Z",
       "last_seen": "2026-03-28T05:08:10.773Z",
       "sponsored": false,
       "verification_available": true
@@ -35751,7 +35817,7 @@
           "url": "https://github.com/SimplePDF/simplepdf-embed"
         }
       ],
-      "last_checked": "2026-11-09T11:41:23.014Z",
+      "last_checked": "2026-11-30T13:47:07.259Z",
       "last_seen": "2026-11-03T10:59:17.537Z",
       "sponsored": false,
       "verification_available": true
@@ -35789,7 +35855,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 3,
+      "fail_streak": 4,
       "evidence": [
         {
           "kind": "github_hit",
@@ -35802,7 +35868,7 @@
           "url": "https://github.com/agentrq/agentrq"
         }
       ],
-      "last_checked": "2026-10-31T09:47:12.564Z",
+      "last_checked": "2026-11-30T13:47:09.278Z",
       "last_seen": "2026-10-15T08:24:54.401Z",
       "sponsored": false,
       "verification_available": true
@@ -35909,7 +35975,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 65,
+      "fail_streak": 66,
       "evidence": [
         {
           "kind": "github_hit",
@@ -35932,7 +35998,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:19:16.807Z",
+      "last_checked": "2026-11-30T13:47:11.176Z",
       "last_seen": "2026-04-14T05:34:57.383Z",
       "sponsored": false,
       "verification_available": true
@@ -36136,7 +36202,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 94,
+      "fail_streak": 95,
       "evidence": [
         {
           "kind": "github_hit",
@@ -36144,7 +36210,7 @@
           "url": "https://github.com/WebMCP-org/chrome-devtools-quickstart"
         }
       ],
-      "last_checked": "2026-11-09T11:41:30.907Z",
+      "last_checked": "2026-11-30T13:47:13.175Z",
       "last_seen": "2026-02-20T05:04:05.458Z",
       "sponsored": false,
       "verification_available": true
@@ -36342,13 +36408,13 @@
       "domain": "crates.io",
       "name": "crates.io",
       "type": [],
-      "confidence": 60,
+      "confidence": 90,
       "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 3,
+      "fail_streak": 4,
       "evidence": [
         {
           "kind": "github_hit",
@@ -36359,9 +36425,14 @@
           "kind": "github_hit",
           "detail": "repo: sderosiaux/chrome-agent",
           "url": "https://github.com/sderosiaux/chrome-agent"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
         }
       ],
-      "last_checked": "2026-11-12T11:19:22.709Z",
+      "last_checked": "2026-11-30T13:47:15.194Z",
       "last_seen": "2026-08-25T04:06:26.934Z",
       "sponsored": false,
       "verification_available": true
@@ -36496,7 +36567,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 13,
+      "fail_streak": 14,
       "evidence": [
         {
           "kind": "github_hit",
@@ -36504,7 +36575,7 @@
           "url": "https://github.com/bagisto/bagisto-docs"
         }
       ],
-      "last_checked": "2026-11-09T11:41:36.916Z",
+      "last_checked": "2026-11-30T13:47:17.170Z",
       "last_seen": "2026-10-15T08:25:04.331Z",
       "sponsored": false,
       "verification_available": true
@@ -36710,7 +36781,7 @@
           "url": "https://github.com/3DStreet/3dstreet"
         }
       ],
-      "last_checked": "2026-11-09T11:41:39.015Z",
+      "last_checked": "2026-11-30T13:47:19.260Z",
       "last_seen": "2026-04-22T05:39:47.907Z",
       "sponsored": false,
       "verification_available": true
@@ -36840,7 +36911,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 77,
+      "fail_streak": 78,
       "evidence": [
         {
           "kind": "github_hit",
@@ -36853,7 +36924,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:19:24.661Z",
+      "last_checked": "2026-11-30T13:47:21.178Z",
       "last_seen": "2026-06-12T08:06:56.412Z",
       "sponsored": false,
       "verification_available": true
@@ -37236,7 +37307,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 13,
+      "fail_streak": 14,
       "evidence": [
         {
           "kind": "github_hit",
@@ -37244,7 +37315,7 @@
           "url": "https://github.com/vercel-labs/mcp-handler"
         }
       ],
-      "last_checked": "2026-11-09T11:41:44.977Z",
+      "last_checked": "2026-11-30T13:47:23.260Z",
       "last_seen": "2026-10-15T08:25:10.409Z",
       "sponsored": false,
       "verification_available": true
@@ -38106,12 +38177,12 @@
       "name": "daemon.md",
       "type": [],
       "confidence": 30,
-      "status": "unverified",
+      "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 2,
+      "fail_streak": 3,
       "evidence": [
         {
           "kind": "github_hit",
@@ -38119,7 +38190,7 @@
           "url": "https://github.com/agentrq/agentrq"
         }
       ],
-      "last_checked": "2026-10-31T09:47:36.497Z",
+      "last_checked": "2026-11-30T13:47:25.169Z",
       "last_seen": "2026-10-30T10:08:49.010Z",
       "sponsored": false,
       "verification_available": true
@@ -38203,7 +38274,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 23,
+      "fail_streak": 24,
       "evidence": [
         {
           "kind": "github_hit",
@@ -38216,7 +38287,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:19:28.849Z",
+      "last_checked": "2026-11-30T13:47:31.484Z",
       "last_seen": "2026-09-27T09:24:03.467Z",
       "sponsored": false,
       "verification_available": true
@@ -38231,7 +38302,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 109,
+      "fail_streak": 110,
       "evidence": [
         {
           "kind": "github_hit",
@@ -38244,7 +38315,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:19:30.733Z",
+      "last_checked": "2026-11-30T13:47:32.503Z",
       "last_seen": "2026-03-28T05:08:38.748Z",
       "sponsored": false,
       "verification_available": true
@@ -38420,7 +38491,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 109,
+      "fail_streak": 110,
       "evidence": [
         {
           "kind": "github_hit",
@@ -38433,7 +38504,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:19:32.671Z",
+      "last_checked": "2026-11-30T13:47:34.493Z",
       "last_seen": "2026-03-28T05:08:40.853Z",
       "sponsored": false,
       "verification_available": true
@@ -39646,7 +39717,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:19:40.755Z",
+      "last_checked": "2026-11-30T13:47:36.586Z",
       "last_seen": "2026-03-06T04:59:14.522Z",
       "sponsored": false,
       "verification_available": true
@@ -39697,7 +39768,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:19:42.683Z",
+      "last_checked": "2026-11-30T13:47:38.505Z",
       "last_seen": "2026-03-28T05:08:58.880Z",
       "sponsored": false,
       "verification_available": true
@@ -39781,7 +39852,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 90,
+      "fail_streak": 91,
       "evidence": [
         {
           "kind": "github_hit",
@@ -39794,7 +39865,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:19:47.059Z",
+      "last_checked": "2026-11-30T13:47:42.252Z",
       "last_seen": "2026-04-01T05:36:12.812Z",
       "sponsored": false,
       "verification_available": true
@@ -40205,7 +40276,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 16,
+      "fail_streak": 17,
       "evidence": [
         {
           "kind": "github_hit",
@@ -40213,7 +40284,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:19:51.130Z",
+      "last_checked": "2026-11-30T13:47:43.350Z",
       "last_seen": "2026-10-08T10:44:34.352Z",
       "sponsored": false,
       "verification_available": true
@@ -41137,7 +41208,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 6,
+      "fail_streak": 7,
       "evidence": [
         {
           "kind": "github_hit",
@@ -41150,7 +41221,7 @@
           "url": "https://github.com/kleinrui/sub-box"
         }
       ],
-      "last_checked": "2026-11-09T11:42:13.601Z",
+      "last_checked": "2026-11-30T13:47:45.274Z",
       "last_seen": "2026-10-22T08:43:26.924Z",
       "sponsored": false,
       "verification_available": true
@@ -41438,7 +41509,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 87,
+      "fail_streak": 88,
       "evidence": [
         {
           "kind": "github_hit",
@@ -41451,7 +41522,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:19:59.171Z",
+      "last_checked": "2026-11-30T13:47:47.292Z",
       "last_seen": "2026-03-28T05:09:18.881Z",
       "sponsored": false,
       "verification_available": true
@@ -41466,7 +41537,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 87,
+      "fail_streak": 88,
       "evidence": [
         {
           "kind": "github_hit",
@@ -41479,7 +41550,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:20:01.184Z",
+      "last_checked": "2026-11-30T13:47:49.273Z",
       "last_seen": "2026-03-28T05:09:20.879Z",
       "sponsored": false,
       "verification_available": true
@@ -41502,7 +41573,7 @@
           "url": "https://github.com/agentrq/agentrq"
         }
       ],
-      "last_checked": "2026-10-31T09:48:09.531Z",
+      "last_checked": "2026-11-30T13:47:51.275Z",
       "last_seen": "2026-10-30T10:09:23.439Z",
       "sponsored": false,
       "verification_available": true
@@ -41835,8 +41906,8 @@
           "url": "https://devdocs.bagisto.com/"
         }
       ],
-      "last_checked": "2026-11-09T11:42:25.612Z",
-      "last_seen": "2026-11-09T11:42:25.612Z",
+      "last_checked": "2026-11-30T13:47:53.395Z",
+      "last_seen": "2026-11-30T13:47:53.395Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -42021,7 +42092,7 @@
           "url": "https://github.com/sdras/jev-webmcp-extension"
         }
       ],
-      "last_checked": "2026-11-12T11:20:11.087Z",
+      "last_checked": "2026-11-30T13:47:55.287Z",
       "last_seen": "2026-05-19T07:01:47.826Z",
       "sponsored": false,
       "verification_available": true
@@ -42223,7 +42294,7 @@
       "type": [
         "webmcp"
       ],
-      "confidence": 100,
+      "confidence": 90,
       "status": "likely",
       "verification_status": "unverified",
       "verification_method": null,
@@ -42252,7 +42323,7 @@
           "url": "https://github.com/GoogleChrome/lighthouse"
         }
       ],
-      "last_checked": "2026-10-19T09:00:08.346Z",
+      "last_checked": "2026-11-30T13:47:57.679Z",
       "last_seen": "2026-10-19T09:00:08.346Z",
       "sponsored": false,
       "verification_available": true
@@ -42371,12 +42442,12 @@
       "name": "development.yaml",
       "type": [],
       "confidence": 30,
-      "status": "unverified",
+      "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 2,
+      "fail_streak": 3,
       "evidence": [
         {
           "kind": "github_hit",
@@ -42384,7 +42455,7 @@
           "url": "https://github.com/agentrq/agentrq"
         }
       ],
-      "last_checked": "2026-10-31T09:48:23.450Z",
+      "last_checked": "2026-11-30T13:47:59.822Z",
       "last_seen": "2026-10-30T10:09:38.949Z",
       "sponsored": false,
       "verification_available": true
@@ -42648,6 +42719,52 @@
       "verification_available": true
     },
     {
+      "domain": "diagram.create",
+      "name": "diagram.create",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
+        }
+      ],
+      "last_checked": "2026-11-30T13:48:01.358Z",
+      "last_seen": "2026-11-30T13:48:01.358Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "diagram.drafftink",
+      "name": "diagram.drafftink",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
+        }
+      ],
+      "last_checked": "2026-11-30T13:48:03.265Z",
+      "last_seen": "2026-11-30T13:48:03.265Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
       "domain": "diagram.export",
       "name": "diagram.export",
       "type": [],
@@ -42713,6 +42830,29 @@
       ],
       "last_checked": "2026-04-19T05:41:31.424Z",
       "last_seen": "2026-03-30T05:38:55.471Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "diagram.mmd",
+      "name": "diagram.mmd",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
+        }
+      ],
+      "last_checked": "2026-11-30T13:48:05.306Z",
+      "last_seen": "2026-11-30T13:48:05.306Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -42987,7 +43127,7 @@
           "url": "https://github.com/heyderekj/dinky"
         }
       ],
-      "last_checked": "2026-10-19T09:00:17.921Z",
+      "last_checked": "2026-11-30T13:48:07.267Z",
       "last_seen": "2026-06-22T09:28:09.909Z",
       "sponsored": false,
       "verification_available": true
@@ -43002,7 +43142,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 8,
+      "fail_streak": 9,
       "evidence": [
         {
           "kind": "github_hit",
@@ -43010,7 +43150,7 @@
           "url": "https://github.com/heyderekj/dinky"
         }
       ],
-      "last_checked": "2026-10-19T09:00:21.678Z",
+      "last_checked": "2026-11-30T13:48:10.200Z",
       "last_seen": "2026-06-22T09:28:12.594Z",
       "sponsored": false,
       "verification_available": true
@@ -43029,10 +43169,10 @@
         {
           "type": "homepage",
           "url": "https://dinkyfiles.com/",
-          "last_success": "2026-10-19T09:00:22.684Z"
+          "last_success": "2026-11-30T13:48:11.269Z"
         }
       ],
-      "last_verified_success": "2026-10-19T09:00:22.684Z",
+      "last_verified_success": "2026-11-30T13:48:11.269Z",
       "fail_streak": 0,
       "evidence": [
         {
@@ -43046,8 +43186,8 @@
           "url": "https://dinkyfiles.com/"
         }
       ],
-      "last_checked": "2026-10-19T09:00:22.684Z",
-      "last_seen": "2026-10-19T09:00:22.684Z",
+      "last_checked": "2026-11-30T13:48:11.269Z",
+      "last_seen": "2026-11-30T13:48:11.269Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -43266,7 +43406,7 @@
           "url": "https://github.com/smucclaw/l4-ide"
         }
       ],
-      "last_checked": "2026-11-12T11:20:15.239Z",
+      "last_checked": "2026-11-30T13:48:13.348Z",
       "last_seen": "2026-02-16T05:15:06.268Z",
       "sponsored": false,
       "verification_available": true
@@ -43419,7 +43559,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 7,
+      "fail_streak": 8,
       "evidence": [
         {
           "kind": "github_hit",
@@ -43427,7 +43567,7 @@
           "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-10-26T09:03:04.094Z",
+      "last_checked": "2026-11-30T13:48:15.320Z",
       "last_seen": "2026-10-15T08:26:07.525Z",
       "sponsored": false,
       "verification_available": true
@@ -43807,7 +43947,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 72,
+      "fail_streak": 73,
       "evidence": [
         {
           "kind": "github_hit",
@@ -43820,7 +43960,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:20:28.145Z",
+      "last_checked": "2026-11-30T13:48:19.846Z",
       "last_seen": "2026-03-28T05:09:40.878Z",
       "sponsored": false,
       "verification_available": true
@@ -44016,7 +44156,7 @@
           "url": "https://github.com/testdino-hq/playwright-skill"
         }
       ],
-      "last_checked": "2026-11-12T11:20:32.037Z",
+      "last_checked": "2026-11-30T13:48:20.945Z",
       "last_seen": "2026-07-14T05:45:01.744Z",
       "sponsored": false,
       "verification_available": true
@@ -44309,10 +44449,10 @@
         {
           "type": "well_known",
           "url": "https://docs.mcp-b.ai/.well-known/mcp.json",
-          "last_success": "2026-11-08T10:27:04.384Z"
+          "last_success": "2026-11-30T13:48:23.158Z"
         }
       ],
-      "last_verified_success": "2026-11-08T10:27:04.384Z",
+      "last_verified_success": "2026-11-30T13:48:23.158Z",
       "fail_streak": 0,
       "evidence": [
         {
@@ -44371,8 +44511,8 @@
           "url": "https://docs.mcp-b.ai/.well-known/mcp.json"
         }
       ],
-      "last_checked": "2026-11-08T10:27:04.384Z",
-      "last_seen": "2026-11-08T10:27:04.384Z",
+      "last_checked": "2026-11-30T13:48:23.158Z",
+      "last_seen": "2026-11-30T13:48:23.158Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -45285,7 +45425,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 1,
+      "fail_streak": 2,
       "evidence": [
         {
           "kind": "github_hit",
@@ -45293,7 +45433,7 @@
           "url": "https://github.com/SimplePDF/simplepdf-embed"
         }
       ],
-      "last_checked": "2026-11-03T11:00:41.659Z",
+      "last_checked": "2026-11-30T13:48:24.990Z",
       "last_seen": "2026-11-03T11:00:41.659Z",
       "sponsored": false,
       "verification_available": true
@@ -45364,7 +45504,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 91,
+      "fail_streak": 92,
       "evidence": [
         {
           "kind": "github_hit",
@@ -45402,7 +45542,7 @@
           "url": "https://github.com/sderosiaux/chrome-agent"
         }
       ],
-      "last_checked": "2026-11-12T11:20:44.045Z",
+      "last_checked": "2026-11-30T13:48:26.912Z",
       "last_seen": "2026-02-18T05:09:55.123Z",
       "sponsored": false,
       "verification_available": true
@@ -45827,6 +45967,52 @@
       "verification_available": true
     },
     {
+      "domain": "drafft-ink.git",
+      "name": "drafft-ink.git",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
+        }
+      ],
+      "last_checked": "2026-11-30T13:48:28.858Z",
+      "last_seen": "2026-11-30T13:48:28.858Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "drafft.ink",
+      "name": "drafft.ink",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 0,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
+        }
+      ],
+      "last_checked": "2026-11-30T13:48:30.915Z",
+      "last_seen": "2026-11-30T13:48:30.915Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
       "domain": "drag-and-drop.md",
       "name": "drag-and-drop.md",
       "type": [],
@@ -45905,7 +46091,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 7,
+      "fail_streak": 8,
       "evidence": [
         {
           "kind": "github_hit",
@@ -45913,7 +46099,7 @@
           "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-10-26T09:03:22.047Z",
+      "last_checked": "2026-11-30T13:48:32.882Z",
       "last_seen": "2026-10-15T08:26:37.916Z",
       "sponsored": false,
       "verification_available": true
@@ -47069,7 +47255,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 62,
+      "fail_streak": 63,
       "evidence": [
         {
           "kind": "github_hit",
@@ -47082,7 +47268,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:20:58.077Z",
+      "last_checked": "2026-11-30T13:48:34.952Z",
       "last_seen": "2026-03-28T05:10:12.718Z",
       "sponsored": false,
       "verification_available": true
@@ -47125,7 +47311,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 60,
+      "fail_streak": 61,
       "evidence": [
         {
           "kind": "github_hit",
@@ -47138,7 +47324,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:21:00.165Z",
+      "last_checked": "2026-11-30T13:48:36.967Z",
       "last_seen": "2026-03-28T05:10:14.883Z",
       "sponsored": false,
       "verification_available": true
@@ -47176,7 +47362,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 58,
+      "fail_streak": 59,
       "evidence": [
         {
           "kind": "github_hit",
@@ -47189,7 +47375,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:21:02.201Z",
+      "last_checked": "2026-11-30T13:48:38.956Z",
       "last_seen": "2026-03-28T05:10:16.881Z",
       "sponsored": false,
       "verification_available": true
@@ -47265,6 +47451,29 @@
       ],
       "last_checked": "2026-06-06T06:45:06.200Z",
       "last_seen": "2026-06-06T06:45:06.200Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "element.create",
+      "name": "element.create",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
+        }
+      ],
+      "last_checked": "2026-11-30T13:48:40.948Z",
+      "last_seen": "2026-11-30T13:48:40.948Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -47853,7 +48062,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 7,
+      "fail_streak": 8,
       "evidence": [
         {
           "kind": "github_hit",
@@ -47861,7 +48070,7 @@
           "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-10-26T09:03:32.051Z",
+      "last_checked": "2026-11-30T13:48:42.940Z",
       "last_seen": "2026-10-15T08:27:05.522Z",
       "sponsored": false,
       "verification_available": true
@@ -48905,6 +49114,52 @@
       "verification_available": true
     },
     {
+      "domain": "events-workflows.svg",
+      "name": "events-workflows.svg",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: agentrq/agentrq",
+          "url": "https://github.com/agentrq/agentrq"
+        }
+      ],
+      "last_checked": "2026-11-30T13:48:44.944Z",
+      "last_seen": "2026-11-30T13:48:44.944Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "events.createtrigger",
+      "name": "events.createtrigger",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: agentrq/agentrq",
+          "url": "https://github.com/agentrq/agentrq"
+        }
+      ],
+      "last_checked": "2026-11-30T13:48:46.871Z",
+      "last_seen": "2026-11-30T13:48:46.871Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
       "domain": "events.json",
       "name": "events.json",
       "type": [],
@@ -49034,7 +49289,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 53,
+      "fail_streak": 54,
       "evidence": [
         {
           "kind": "github_hit",
@@ -49047,7 +49302,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:21:16.078Z",
+      "last_checked": "2026-11-30T13:48:48.961Z",
       "last_seen": "2026-03-28T05:10:26.885Z",
       "sponsored": false,
       "verification_available": true
@@ -49062,7 +49317,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 53,
+      "fail_streak": 54,
       "evidence": [
         {
           "kind": "github_hit",
@@ -49075,7 +49330,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:21:18.211Z",
+      "last_checked": "2026-11-30T13:48:50.878Z",
       "last_seen": "2026-03-28T05:10:28.882Z",
       "sponsored": false,
       "verification_available": true
@@ -49204,7 +49459,7 @@
           "url": "https://github.com/sderosiaux/chrome-agent"
         }
       ],
-      "last_checked": "2026-11-12T11:21:20.207Z",
+      "last_checked": "2026-11-30T13:48:52.961Z",
       "last_seen": "2026-02-16T05:15:54.308Z",
       "sponsored": false,
       "verification_available": true
@@ -49564,7 +49819,7 @@
           "url": "https://github.com/aptos-labs/explorer"
         }
       ],
-      "last_checked": "2026-11-03T11:01:17.582Z",
+      "last_checked": "2026-11-30T13:48:54.869Z",
       "last_seen": "2026-05-01T06:29:28.988Z",
       "sponsored": false,
       "verification_available": true
@@ -49579,7 +49834,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 22,
+      "fail_streak": 23,
       "evidence": [
         {
           "kind": "github_hit",
@@ -49587,7 +49842,7 @@
           "url": "https://github.com/aptos-labs/explorer"
         }
       ],
-      "last_checked": "2026-11-03T11:01:19.653Z",
+      "last_checked": "2026-11-30T13:48:56.926Z",
       "last_seen": "2026-05-01T06:29:31.062Z",
       "sponsored": false,
       "verification_available": true
@@ -49708,6 +49963,29 @@
       "verification_available": true
     },
     {
+      "domain": "extensions.md",
+      "name": "extensions.md",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: agentrq/agentrq",
+          "url": "https://github.com/agentrq/agentrq"
+        }
+      ],
+      "last_checked": "2026-11-30T13:48:58.862Z",
+      "last_seen": "2026-11-30T13:48:58.862Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
       "domain": "externalorchestrator.ts",
       "name": "externalorchestrator.ts",
       "type": [],
@@ -49740,7 +50018,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 7,
+      "fail_streak": 8,
       "evidence": [
         {
           "kind": "github_hit",
@@ -49748,7 +50026,7 @@
           "url": "https://github.com/vercel-labs/mcp-handler"
         }
       ],
-      "last_checked": "2026-11-03T11:01:21.555Z",
+      "last_checked": "2026-11-30T13:49:00.968Z",
       "last_seen": "2026-10-17T07:56:23.174Z",
       "sponsored": false,
       "verification_available": true
@@ -50190,7 +50468,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:21:38.073Z",
+      "last_checked": "2026-11-30T13:49:02.912Z",
       "last_seen": "2026-03-28T05:10:45.272Z",
       "sponsored": false,
       "verification_available": true
@@ -51447,7 +51725,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 5,
+      "fail_streak": 6,
       "evidence": [
         {
           "kind": "github_hit",
@@ -51455,7 +51733,7 @@
           "url": "https://github.com/yigitkonur/awesome-webmcp"
         }
       ],
-      "last_checked": "2026-10-26T09:04:06.485Z",
+      "last_checked": "2026-11-30T13:49:04.996Z",
       "last_seen": "2026-07-10T07:01:57.296Z",
       "sponsored": false,
       "verification_available": true
@@ -51562,7 +51840,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 43,
+      "fail_streak": 44,
       "evidence": [
         {
           "kind": "github_hit",
@@ -51575,7 +51853,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:21:50.230Z",
+      "last_checked": "2026-11-30T13:49:06.888Z",
       "last_seen": "2026-03-30T05:40:07.600Z",
       "sponsored": false,
       "verification_available": true
@@ -51590,7 +51868,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 43,
+      "fail_streak": 44,
       "evidence": [
         {
           "kind": "github_hit",
@@ -51603,7 +51881,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:21:52.138Z",
+      "last_checked": "2026-11-30T13:49:08.969Z",
       "last_seen": "2026-03-30T05:40:09.622Z",
       "sponsored": false,
       "verification_available": true
@@ -51618,7 +51896,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 42,
+      "fail_streak": 43,
       "evidence": [
         {
           "kind": "github_hit",
@@ -51631,7 +51909,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:21:54.262Z",
+      "last_checked": "2026-11-30T13:49:10.964Z",
       "last_seen": "2026-03-30T05:40:11.618Z",
       "sponsored": false,
       "verification_available": true
@@ -51752,6 +52030,29 @@
       "verification_available": true
     },
     {
+      "domain": "forks.md",
+      "name": "forks.md",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: agentrq/agentrq",
+          "url": "https://github.com/agentrq/agentrq"
+        }
+      ],
+      "last_checked": "2026-11-30T13:49:12.889Z",
+      "last_seen": "2026-11-30T13:49:12.889Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
       "domain": "form.field",
       "name": "form.field",
       "type": [],
@@ -51820,7 +52121,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-12T11:21:58.117Z",
+      "last_checked": "2026-11-30T13:49:14.966Z",
       "last_seen": "2026-09-24T08:35:44.015Z",
       "sponsored": false,
       "verification_available": true
@@ -51950,7 +52251,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 11,
+      "fail_streak": 12,
       "evidence": [
         {
           "kind": "github_hit",
@@ -51958,7 +52259,7 @@
           "url": "https://github.com/forter/agentic-readiness-guide"
         }
       ],
-      "last_checked": "2026-11-03T11:01:41.767Z",
+      "last_checked": "2026-11-30T13:49:16.998Z",
       "last_seen": "2026-07-14T05:46:38.614Z",
       "sponsored": false,
       "verification_available": true
@@ -51978,10 +52279,10 @@
         {
           "type": "well_known",
           "url": "https://forter.com/.well-known/mcp.json",
-          "last_success": "2026-11-03T11:01:43.596Z"
+          "last_success": "2026-11-30T13:49:18.878Z"
         }
       ],
-      "last_verified_success": "2026-11-03T11:01:43.596Z",
+      "last_verified_success": "2026-11-30T13:49:18.878Z",
       "fail_streak": 0,
       "evidence": [
         {
@@ -52000,8 +52301,8 @@
           "url": "https://forter.com/"
         }
       ],
-      "last_checked": "2026-11-03T11:01:43.596Z",
-      "last_seen": "2026-11-03T11:01:43.596Z",
+      "last_checked": "2026-11-30T13:49:18.878Z",
+      "last_seen": "2026-11-30T13:49:18.878Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -52613,7 +52914,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 6,
+      "fail_streak": 7,
       "evidence": [
         {
           "kind": "github_hit",
@@ -52621,7 +52922,7 @@
           "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-10-26T09:04:24.510Z",
+      "last_checked": "2026-11-30T13:49:20.931Z",
       "last_seen": "2026-10-17T07:56:45.487Z",
       "sponsored": false,
       "verification_available": true
@@ -53573,7 +53874,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 35,
+      "fail_streak": 36,
       "evidence": [
         {
           "kind": "github_hit",
@@ -53586,7 +53887,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-03T11:01:51.790Z",
+      "last_checked": "2026-11-30T13:49:22.964Z",
       "last_seen": "2026-03-30T05:40:37.504Z",
       "sponsored": false,
       "verification_available": true
@@ -54032,7 +54333,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "evidence": [
         {
           "kind": "github_hit",
@@ -54040,7 +54341,7 @@
           "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-10-26T09:04:37.981Z",
+      "last_checked": "2026-11-30T13:49:24.891Z",
       "last_seen": "2026-10-22T08:45:38.402Z",
       "sponsored": false,
       "verification_available": true
@@ -54055,7 +54356,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "evidence": [
         {
           "kind": "github_hit",
@@ -54063,7 +54364,7 @@
           "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-10-26T09:04:40.008Z",
+      "last_checked": "2026-11-30T13:49:26.896Z",
       "last_seen": "2026-10-22T08:45:40.442Z",
       "sponsored": false,
       "verification_available": true
@@ -54229,7 +54530,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-03T11:01:57.667Z",
+      "last_checked": "2026-11-30T13:49:28.957Z",
       "last_seen": "2026-03-30T05:40:47.542Z",
       "sponsored": false,
       "verification_available": true
@@ -54419,6 +54720,29 @@
       "verification_available": true
     },
     {
+      "domain": "hasmcp.com",
+      "name": "hasmcp.com",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 0,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: agentrq/agentrq",
+          "url": "https://github.com/agentrq/agentrq"
+        }
+      ],
+      "last_checked": "2026-11-30T13:49:30.911Z",
+      "last_seen": "2026-11-30T13:49:30.911Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
       "domain": "hatchet.run",
       "name": "hatchet.run",
       "type": [],
@@ -54474,7 +54798,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 10,
+      "fail_streak": 11,
       "evidence": [
         {
           "kind": "github_hit",
@@ -54487,7 +54811,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-03T11:01:59.611Z",
+      "last_checked": "2026-11-30T13:49:32.983Z",
       "last_seen": "2026-07-02T06:57:47.220Z",
       "sponsored": false,
       "verification_available": true
@@ -54548,7 +54872,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 10,
+      "fail_streak": 11,
       "evidence": [
         {
           "kind": "github_hit",
@@ -54561,7 +54885,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-03T11:02:01.645Z",
+      "last_checked": "2026-11-30T13:49:34.973Z",
       "last_seen": "2026-07-02T06:57:49.278Z",
       "sponsored": false,
       "verification_available": true
@@ -54635,7 +54959,7 @@
           "url": "https://github.com/heyderekj/binky"
         }
       ],
-      "last_checked": "2026-07-18T05:42:25.761Z",
+      "last_checked": "2026-11-30T13:49:36.979Z",
       "last_seen": "2026-07-02T06:57:56.474Z",
       "sponsored": false,
       "verification_available": true
@@ -54696,7 +55020,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 13,
+      "fail_streak": 14,
       "evidence": [
         {
           "kind": "github_hit",
@@ -54709,7 +55033,7 @@
           "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-10-26T09:04:48.028Z",
+      "last_checked": "2026-11-30T13:49:38.961Z",
       "last_seen": "2026-03-30T05:40:51.473Z",
       "sponsored": false,
       "verification_available": true
@@ -54764,8 +55088,8 @@
       "domain": "hooks.md",
       "name": "hooks.md",
       "type": [],
-      "confidence": 30,
-      "status": "unverified",
+      "confidence": 60,
+      "status": "likely",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
@@ -54776,9 +55100,14 @@
           "kind": "github_hit",
           "detail": "repo: Idk507/PaperPilot",
           "url": "https://github.com/Idk507/PaperPilot"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: agentrq/agentrq",
+          "url": "https://github.com/agentrq/agentrq"
         }
       ],
-      "last_checked": "2026-10-26T09:04:50.104Z",
+      "last_checked": "2026-11-30T13:49:40.899Z",
       "last_seen": "2026-10-22T08:45:50.405Z",
       "sponsored": false,
       "verification_available": true
@@ -55396,7 +55725,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-11-03T11:02:07.582Z",
+      "last_checked": "2026-11-30T13:49:43.347Z",
       "last_seen": "2026-03-30T05:40:59.483Z",
       "sponsored": false,
       "verification_available": true
@@ -55421,6 +55750,29 @@
       ],
       "last_checked": "2026-07-14T05:47:35.437Z",
       "last_seen": "2026-07-14T05:47:35.437Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "iframe.md",
+      "name": "iframe.md",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: SimplePDF/simplepdf-embed",
+          "url": "https://github.com/SimplePDF/simplepdf-embed"
+        }
+      ],
+      "last_checked": "2026-11-30T13:49:45.001Z",
+      "last_seen": "2026-11-30T13:49:45.001Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -55526,7 +55878,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 26,
+      "fail_streak": 27,
       "evidence": [
         {
           "kind": "github_hit",
@@ -55534,7 +55886,7 @@
           "url": "https://github.com/WebMCP-org/chrome-devtools-quickstart"
         }
       ],
-      "last_checked": "2026-10-24T08:16:28.177Z",
+      "last_checked": "2026-11-30T13:49:46.966Z",
       "last_seen": "2026-02-20T05:06:13.321Z",
       "sponsored": false,
       "verification_available": true
@@ -55557,7 +55909,7 @@
           "url": "https://github.com/Cherry/placeholders.dev"
         }
       ],
-      "last_checked": "2026-10-24T08:16:30.208Z",
+      "last_checked": "2026-11-30T13:49:48.899Z",
       "last_seen": "2026-10-23T08:41:24.993Z",
       "sponsored": false,
       "verification_available": true
@@ -55576,10 +55928,10 @@
         {
           "type": "well_known",
           "url": "https://img.shields.io/.well-known/mcp.json",
-          "last_success": "2026-11-08T10:27:22.514Z"
+          "last_success": "2026-11-30T13:49:50.920Z"
         }
       ],
-      "last_verified_success": "2026-11-08T10:27:22.514Z",
+      "last_verified_success": "2026-11-30T13:49:50.920Z",
       "fail_streak": 0,
       "evidence": [
         {
@@ -55841,10 +56193,20 @@
           "kind": "github_hit",
           "detail": "repo: ShivaBhattacharjee/Tokokino",
           "url": "https://github.com/ShivaBhattacharjee/Tokokino"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: agentrq/agentrq",
+          "url": "https://github.com/agentrq/agentrq"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: SimplePDF/simplepdf-embed",
+          "url": "https://github.com/SimplePDF/simplepdf-embed"
         }
       ],
-      "last_checked": "2026-11-08T10:27:22.514Z",
-      "last_seen": "2026-11-08T10:27:22.514Z",
+      "last_checked": "2026-11-30T13:49:50.920Z",
+      "last_seen": "2026-11-30T13:49:50.920Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -55876,12 +56238,12 @@
       "name": "implementations.md",
       "type": [],
       "confidence": 30,
-      "status": "unverified",
+      "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 2,
+      "fail_streak": 3,
       "evidence": [
         {
           "kind": "github_hit",
@@ -55889,7 +56251,7 @@
           "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-10-24T08:16:34.300Z",
+      "last_checked": "2026-11-30T13:49:53.027Z",
       "last_seen": "2026-10-23T08:41:29.015Z",
       "sponsored": false,
       "verification_available": true
@@ -55937,6 +56299,29 @@
       ],
       "last_checked": "2026-04-19T05:43:45.598Z",
       "last_seen": "2026-04-03T05:23:28.245Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "in.drafftink",
+      "name": "in.drafftink",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
+        }
+      ],
+      "last_checked": "2026-11-30T13:49:54.894Z",
+      "last_seen": "2026-11-30T13:49:54.894Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -56150,7 +56535,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 3,
+      "fail_streak": 4,
       "evidence": [
         {
           "kind": "github_hit",
@@ -56158,7 +56543,7 @@
           "url": "https://github.com/forter/agentic-readiness-guide"
         }
       ],
-      "last_checked": "2026-10-24T08:16:40.205Z",
+      "last_checked": "2026-11-30T13:49:56.937Z",
       "last_seen": "2026-07-17T05:59:40.816Z",
       "sponsored": false,
       "verification_available": true
@@ -56195,13 +56580,13 @@
       "domain": "index.ts",
       "name": "index.ts",
       "type": [],
-      "confidence": 90,
+      "confidence": 100,
       "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 5,
+      "fail_streak": 6,
       "evidence": [
         {
           "kind": "github_hit",
@@ -56217,9 +56602,14 @@
           "kind": "github_hit",
           "detail": "repo: Legit-Control/webMCP-exploration",
           "url": "https://github.com/Legit-Control/webMCP-exploration"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: judegomila/OnCo",
+          "url": "https://github.com/judegomila/OnCo"
         }
       ],
-      "last_checked": "2026-04-21T05:39:49.925Z",
+      "last_checked": "2026-11-30T13:49:59.595Z",
       "last_seen": "2026-02-16T05:16:56.304Z",
       "sponsored": false,
       "verification_available": true
@@ -56317,6 +56707,29 @@
       "verification_available": true
     },
     {
+      "domain": "install-agentrqd.sh",
+      "name": "install-agentrqd.sh",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: agentrq/agentrq",
+          "url": "https://github.com/agentrq/agentrq"
+        }
+      ],
+      "last_checked": "2026-11-30T13:50:00.957Z",
+      "last_seen": "2026-11-30T13:50:00.957Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
       "domain": "install.html",
       "name": "install.html",
       "type": [],
@@ -56340,16 +56753,39 @@
       "verification_available": true
     },
     {
+      "domain": "install.md",
+      "name": "install.md",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 0,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
+        }
+      ],
+      "last_checked": "2026-11-30T13:50:02.961Z",
+      "last_seen": "2026-11-30T13:50:02.961Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
       "domain": "install.sh",
       "name": "install.sh",
       "type": [],
-      "confidence": 60,
+      "confidence": 90,
       "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 8,
+      "fail_streak": 9,
       "evidence": [
         {
           "kind": "github_hit",
@@ -56360,9 +56796,14 @@
           "kind": "github_hit",
           "detail": "repo: pocketpaw/pocketpaw",
           "url": "https://github.com/pocketpaw/pocketpaw"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: agentrq/agentrq",
+          "url": "https://github.com/agentrq/agentrq"
         }
       ],
-      "last_checked": "2026-07-18T05:42:55.870Z",
+      "last_checked": "2026-11-30T13:50:05.743Z",
       "last_seen": "2026-02-16T05:16:58.200Z",
       "sponsored": false,
       "verification_available": true
@@ -56371,22 +56812,50 @@
       "domain": "installation-complete.md",
       "name": "installation-complete.md",
       "type": [],
-      "confidence": 30,
+      "confidence": 60,
       "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 20,
+      "fail_streak": 21,
       "evidence": [
         {
           "kind": "github_hit",
           "detail": "repo: escapeboy/ai-prompts",
           "url": "https://github.com/escapeboy/ai-prompts"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-07-09T07:01:31.322Z",
+      "last_checked": "2026-11-30T13:50:07.918Z",
       "last_seen": "2026-03-30T05:41:15.885Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "institutions.ts",
+      "name": "institutions.ts",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: judegomila/OnCo",
+          "url": "https://github.com/judegomila/OnCo"
+        }
+      ],
+      "last_checked": "2026-11-30T13:50:09.665Z",
+      "last_seen": "2026-11-30T13:50:09.665Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -56433,6 +56902,29 @@
       ],
       "last_checked": "2026-11-08T10:27:24.445Z",
       "last_seen": "2026-05-22T07:00:39.473Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "integration-seams.md",
+      "name": "integration-seams.md",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
+        }
+      ],
+      "last_checked": "2026-11-30T13:50:11.726Z",
+      "last_seen": "2026-11-30T13:50:11.726Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -56739,21 +57231,26 @@
       "domain": "ios-claude-md-template.md",
       "name": "ios-claude-md-template.md",
       "type": [],
-      "confidence": 30,
+      "confidence": 60,
       "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 18,
+      "fail_streak": 19,
       "evidence": [
         {
           "kind": "github_hit",
           "detail": "repo: escapeboy/ai-prompts",
           "url": "https://github.com/escapeboy/ai-prompts"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-07-09T07:01:40.799Z",
+      "last_checked": "2026-11-30T13:50:13.751Z",
       "last_seen": "2026-03-30T05:41:19.479Z",
       "sponsored": false,
       "verification_available": true
@@ -56762,21 +57259,26 @@
       "domain": "ios-guide.md",
       "name": "ios-guide.md",
       "type": [],
-      "confidence": 30,
+      "confidence": 60,
       "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 18,
+      "fail_streak": 19,
       "evidence": [
         {
           "kind": "github_hit",
           "detail": "repo: escapeboy/ai-prompts",
           "url": "https://github.com/escapeboy/ai-prompts"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-07-09T07:01:42.870Z",
+      "last_checked": "2026-11-30T13:50:15.706Z",
       "last_seen": "2026-03-30T05:41:21.684Z",
       "sponsored": false,
       "verification_available": true
@@ -56785,22 +57287,162 @@
       "domain": "ios-subagent.md",
       "name": "ios-subagent.md",
       "type": [],
-      "confidence": 30,
+      "confidence": 60,
       "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 18,
+      "fail_streak": 19,
       "evidence": [
         {
           "kind": "github_hit",
           "detail": "repo: escapeboy/ai-prompts",
           "url": "https://github.com/escapeboy/ai-prompts"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-07-09T07:01:44.942Z",
+      "last_checked": "2026-11-30T13:50:17.739Z",
       "last_seen": "2026-03-30T05:41:23.633Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "iphone.md",
+      "name": "iphone.md",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: agentrq/agentrq",
+          "url": "https://github.com/agentrq/agentrq"
+        }
+      ],
+      "last_checked": "2026-11-30T13:50:19.735Z",
+      "last_seen": "2026-11-30T13:50:19.735Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "isainative.dev",
+      "name": "isainative.dev",
+      "type": [
+        "mcp-server",
+        "webmcp"
+      ],
+      "confidence": 100,
+      "status": "verified",
+      "verification_status": "verified",
+      "verification_method": "well_known",
+      "proof": [
+        {
+          "type": "well_known",
+          "url": "https://isainative.dev/.well-known/mcp.json",
+          "last_success": "2026-11-30T13:50:21.664Z"
+        }
+      ],
+      "last_verified_success": "2026-11-30T13:50:21.664Z",
+      "fail_streak": 0,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: yigitkonur/awesome-webmcp",
+          "url": "https://github.com/yigitkonur/awesome-webmcp"
+        },
+        {
+          "kind": "well_known_mcp_json",
+          "detail": "found .well-known/mcp.json",
+          "url": "https://isainative.dev/.well-known/mcp.json"
+        },
+        {
+          "kind": "heuristic_html",
+          "detail": "heuristic match in homepage html",
+          "url": "https://isainative.dev/"
+        }
+      ],
+      "last_checked": "2026-11-30T13:50:21.664Z",
+      "last_seen": "2026-11-30T13:50:21.664Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "isitagentready.com",
+      "name": "isitagentready.com",
+      "type": [
+        "mcp-server",
+        "webmcp"
+      ],
+      "confidence": 100,
+      "status": "verified",
+      "verification_status": "verified",
+      "verification_method": "well_known",
+      "proof": [
+        {
+          "type": "homepage",
+          "url": "https://isitagentready.com/",
+          "last_success": "2026-11-30T13:50:23.954Z"
+        },
+        {
+          "type": "well_known",
+          "url": "https://isitagentready.com/.well-known/mcp.json",
+          "last_success": "2026-11-30T13:50:23.954Z"
+        }
+      ],
+      "last_verified_success": "2026-11-30T13:50:23.954Z",
+      "fail_streak": 0,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
+        },
+        {
+          "kind": "well_known_mcp_json",
+          "detail": "found .well-known/mcp.json",
+          "url": "https://isitagentready.com/.well-known/mcp.json"
+        },
+        {
+          "kind": "heuristic_html",
+          "detail": "heuristic match in homepage html",
+          "url": "https://isitagentready.com/"
+        }
+      ],
+      "last_checked": "2026-11-30T13:50:23.954Z",
+      "last_seen": "2026-11-30T13:50:23.954Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "isolated-workspaces.svg",
+      "name": "isolated-workspaces.svg",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: agentrq/agentrq",
+          "url": "https://github.com/agentrq/agentrq"
+        }
+      ],
+      "last_checked": "2026-11-30T13:50:25.654Z",
+      "last_seen": "2026-11-30T13:50:25.654Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -56974,6 +57616,29 @@
       ],
       "last_checked": "2026-04-20T05:52:21.712Z",
       "last_seen": "2026-04-20T05:52:21.712Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "jira.md",
+      "name": "jira.md",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: agentrq/agentrq",
+          "url": "https://github.com/agentrq/agentrq"
+        }
+      ],
+      "last_checked": "2026-11-30T13:50:27.643Z",
+      "last_seen": "2026-11-30T13:50:27.643Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -57330,6 +57995,29 @@
       "verification_available": true
     },
     {
+      "domain": "key-people.md",
+      "name": "key-people.md",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: yigitkonur/awesome-webmcp",
+          "url": "https://github.com/yigitkonur/awesome-webmcp"
+        }
+      ],
+      "last_checked": "2026-11-30T13:50:29.864Z",
+      "last_seen": "2026-11-30T13:50:29.864Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
       "domain": "kill-baidu-ad.txt",
       "name": "kill-baidu-ad.txt",
       "type": [],
@@ -57427,6 +58115,29 @@
       "verification_available": true
     },
     {
+      "domain": "konvajs.org",
+      "name": "konvajs.org",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 0,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
+        }
+      ],
+      "last_checked": "2026-11-30T13:50:31.978Z",
+      "last_seen": "2026-11-30T13:50:31.978Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
       "domain": "koumoul-dev.github.io",
       "name": "koumoul-dev.github.io",
       "type": [],
@@ -57454,12 +58165,12 @@
       "name": "l.forter.com",
       "type": [],
       "confidence": 30,
-      "status": "unverified",
+      "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 2,
+      "fail_streak": 3,
       "evidence": [
         {
           "kind": "github_hit",
@@ -57467,8 +58178,31 @@
           "url": "https://github.com/forter/agentic-readiness-guide"
         }
       ],
-      "last_checked": "2026-07-18T05:43:18.690Z",
+      "last_checked": "2026-11-30T13:50:33.660Z",
       "last_seen": "2026-07-17T06:00:12.147Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "labs-product-0a0a0a.svg",
+      "name": "labs-product-0a0a0a.svg",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: vercel-labs/mcp-handler",
+          "url": "https://github.com/vercel-labs/mcp-handler"
+        }
+      ],
+      "last_checked": "2026-11-30T13:50:35.853Z",
+      "last_seen": "2026-11-30T13:50:35.853Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -57545,7 +58279,7 @@
       "domain": "laraplugins.io",
       "name": "laraplugins.io",
       "type": [],
-      "confidence": 30,
+      "confidence": 60,
       "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
@@ -57557,9 +58291,14 @@
           "kind": "github_hit",
           "detail": "repo: escapeboy/ai-prompts",
           "url": "https://github.com/escapeboy/ai-prompts"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-07-09T07:01:56.792Z",
+      "last_checked": "2026-11-30T13:50:37.666Z",
       "last_seen": "2026-04-01T05:39:15.921Z",
       "sponsored": false,
       "verification_available": true
@@ -57568,21 +58307,26 @@
       "domain": "laravel-claude-md-template.md",
       "name": "laravel-claude-md-template.md",
       "type": [],
-      "confidence": 30,
+      "confidence": 60,
       "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 13,
+      "fail_streak": 14,
       "evidence": [
         {
           "kind": "github_hit",
           "detail": "repo: escapeboy/ai-prompts",
           "url": "https://github.com/escapeboy/ai-prompts"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-07-09T07:01:58.802Z",
+      "last_checked": "2026-11-30T13:50:39.671Z",
       "last_seen": "2026-04-10T05:40:15.831Z",
       "sponsored": false,
       "verification_available": true
@@ -57591,21 +58335,26 @@
       "domain": "laravel-specialist.md",
       "name": "laravel-specialist.md",
       "type": [],
-      "confidence": 30,
+      "confidence": 60,
       "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 13,
+      "fail_streak": 14,
       "evidence": [
         {
           "kind": "github_hit",
           "detail": "repo: escapeboy/ai-prompts",
           "url": "https://github.com/escapeboy/ai-prompts"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-07-09T07:02:00.854Z",
+      "last_checked": "2026-11-30T13:50:41.735Z",
       "last_seen": "2026-04-10T05:40:17.024Z",
       "sponsored": false,
       "verification_available": true
@@ -57614,21 +58363,26 @@
       "domain": "laravel-subagent.md",
       "name": "laravel-subagent.md",
       "type": [],
-      "confidence": 30,
+      "confidence": 60,
       "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 13,
+      "fail_streak": 14,
       "evidence": [
         {
           "kind": "github_hit",
           "detail": "repo: escapeboy/ai-prompts",
           "url": "https://github.com/escapeboy/ai-prompts"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-07-09T07:02:02.859Z",
+      "last_checked": "2026-11-30T13:50:43.736Z",
       "last_seen": "2026-04-10T05:40:19.036Z",
       "sponsored": false,
       "verification_available": true
@@ -57637,8 +58391,8 @@
       "domain": "laravel.com",
       "name": "laravel.com",
       "type": [],
-      "confidence": 30,
-      "status": "unverified",
+      "confidence": 60,
+      "status": "likely",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
@@ -57649,9 +58403,14 @@
           "kind": "github_hit",
           "detail": "repo: escapeboy/ai-prompts",
           "url": "https://github.com/escapeboy/ai-prompts"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-07-09T07:02:04.970Z",
+      "last_checked": "2026-11-30T13:50:45.747Z",
       "last_seen": "2026-04-10T05:40:21.044Z",
       "sponsored": false,
       "verification_available": true
@@ -57998,7 +58757,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 16,
+      "fail_streak": 17,
       "evidence": [
         {
           "kind": "github_hit",
@@ -58034,9 +58793,14 @@
           "kind": "github_hit",
           "detail": "repo: SolidInvoice/SolidInvoice",
           "url": "https://github.com/SolidInvoice/SolidInvoice"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: SimplePDF/simplepdf-embed",
+          "url": "https://github.com/SimplePDF/simplepdf-embed"
         }
       ],
-      "last_checked": "2026-11-08T10:27:30.444Z",
+      "last_checked": "2026-11-30T13:50:47.848Z",
       "last_seen": "2026-02-16T05:17:18.656Z",
       "sponsored": false,
       "verification_available": true
@@ -58071,6 +58835,29 @@
       ],
       "last_checked": "2026-07-18T05:43:24.706Z",
       "last_seen": "2026-02-16T05:17:20.673Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "license.md",
+      "name": "license.md",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 0,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: SimplePDF/simplepdf-embed",
+          "url": "https://github.com/SimplePDF/simplepdf-embed"
+        }
+      ],
+      "last_checked": "2026-11-30T13:50:49.729Z",
+      "last_seen": "2026-11-30T13:50:49.729Z",
       "sponsored": false,
       "verification_available": true
     },
@@ -58233,6 +59020,29 @@
       "verification_available": true
     },
     {
+      "domain": "live-terminals.svg",
+      "name": "live-terminals.svg",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: agentrq/agentrq",
+          "url": "https://github.com/agentrq/agentrq"
+        }
+      ],
+      "last_checked": "2026-11-30T13:50:51.799Z",
+      "last_seen": "2026-11-30T13:50:51.799Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
       "domain": "llm_mlx_server:8000",
       "name": "llm_mlx_server:8000",
       "type": [],
@@ -58325,6 +59135,29 @@
       "verification_available": true
     },
     {
+      "domain": "llms-full.txt",
+      "name": "llms-full.txt",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: judegomila/OnCo",
+          "url": "https://github.com/judegomila/OnCo"
+        }
+      ],
+      "last_checked": "2026-11-30T13:50:53.727Z",
+      "last_seen": "2026-11-30T13:50:53.727Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
       "domain": "llms.txt",
       "name": "llms.txt",
       "type": [],
@@ -58334,7 +59167,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 16,
+      "fail_streak": 17,
       "evidence": [
         {
           "kind": "github_hit",
@@ -58360,9 +59193,29 @@
           "kind": "github_hit",
           "detail": "repo: forter/agentic-readiness-guide",
           "url": "https://github.com/forter/agentic-readiness-guide"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: judegomila/OnCo",
+          "url": "https://github.com/judegomila/OnCo"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: heyderekj/dinky",
+          "url": "https://github.com/heyderekj/dinky"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: yigitkonur/awesome-webmcp",
+          "url": "https://github.com/yigitkonur/awesome-webmcp"
         }
       ],
-      "last_checked": "2026-11-08T10:27:34.584Z",
+      "last_checked": "2026-11-30T13:50:55.684Z",
       "last_seen": "2026-02-16T05:17:32.838Z",
       "sponsored": false,
       "verification_available": true
@@ -58417,21 +59270,26 @@
       "domain": "local-cli.md",
       "name": "local-cli.md",
       "type": [],
-      "confidence": 30,
-      "status": "unverified",
+      "confidence": 60,
+      "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 2,
+      "fail_streak": 3,
       "evidence": [
         {
           "kind": "github_hit",
           "detail": "repo: heyderekj/binky",
           "url": "https://github.com/heyderekj/binky"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: heyderekj/dinky",
+          "url": "https://github.com/heyderekj/dinky"
         }
       ],
-      "last_checked": "2026-07-18T05:43:40.888Z",
+      "last_checked": "2026-11-30T13:50:57.669Z",
       "last_seen": "2026-07-17T06:00:34.473Z",
       "sponsored": false,
       "verification_available": true
@@ -58543,7 +59401,7 @@
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "evidence": [
         {
           "kind": "github_hit",
@@ -58564,9 +59422,14 @@
           "kind": "github_hit",
           "detail": "repo: Silentely/eSIM-Tools",
           "url": "https://github.com/Silentely/eSIM-Tools"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: vercel-labs/mcp-handler",
+          "url": "https://github.com/vercel-labs/mcp-handler"
         }
       ],
-      "last_checked": "2026-07-15T05:47:05.043Z",
+      "last_checked": "2026-11-30T13:50:59.665Z",
       "last_seen": "2026-02-16T05:17:36.831Z",
       "sponsored": false,
       "verification_available": true
@@ -59294,6 +60157,29 @@
       "verification_available": true
     },
     {
+      "domain": "logo-original.png",
+      "name": "logo-original.png",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: PatWie/drafft-ink",
+          "url": "https://github.com/PatWie/drafft-ink"
+        }
+      ],
+      "last_checked": "2026-11-30T13:51:01.643Z",
+      "last_seen": "2026-11-30T13:51:01.643Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
       "domain": "logo.png",
       "name": "logo.png",
       "type": [],
@@ -59394,21 +60280,26 @@
       "domain": "loop-monitor.md",
       "name": "loop-monitor.md",
       "type": [],
-      "confidence": 30,
+      "confidence": 60,
       "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 7,
+      "fail_streak": 8,
       "evidence": [
         {
           "kind": "github_hit",
           "detail": "repo: escapeboy/ai-prompts",
           "url": "https://github.com/escapeboy/ai-prompts"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-05-10T06:25:51.907Z",
+      "last_checked": "2026-11-30T13:51:03.652Z",
       "last_seen": "2026-04-10T05:41:00.843Z",
       "sponsored": false,
       "verification_available": true
@@ -59483,24 +60374,75 @@
       "verification_available": true
     },
     {
+      "domain": "m1-1.md",
+      "name": "m1-1.md",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: forter/agentic-readiness-guide",
+          "url": "https://github.com/forter/agentic-readiness-guide"
+        }
+      ],
+      "last_checked": "2026-11-30T13:51:05.680Z",
+      "last_seen": "2026-11-30T13:51:05.680Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
+      "domain": "machines.svg",
+      "name": "machines.svg",
+      "type": [],
+      "confidence": 30,
+      "status": "unverified",
+      "verification_status": "unverified",
+      "verification_method": null,
+      "proof": [],
+      "last_verified_success": null,
+      "fail_streak": 1,
+      "evidence": [
+        {
+          "kind": "github_hit",
+          "detail": "repo: agentrq/agentrq",
+          "url": "https://github.com/agentrq/agentrq"
+        }
+      ],
+      "last_checked": "2026-11-30T13:51:07.749Z",
+      "last_seen": "2026-11-30T13:51:07.749Z",
+      "sponsored": false,
+      "verification_available": true
+    },
+    {
       "domain": "macos-claude-md-template.md",
       "name": "macos-claude-md-template.md",
       "type": [],
-      "confidence": 30,
+      "confidence": 60,
       "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 7,
+      "fail_streak": 8,
       "evidence": [
         {
           "kind": "github_hit",
           "detail": "repo: escapeboy/ai-prompts",
           "url": "https://github.com/escapeboy/ai-prompts"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-05-10T06:25:57.921Z",
+      "last_checked": "2026-11-30T13:51:09.663Z",
       "last_seen": "2026-04-10T05:41:03.366Z",
       "sponsored": false,
       "verification_available": true
@@ -59509,21 +60451,26 @@
       "domain": "macos-guide.md",
       "name": "macos-guide.md",
       "type": [],
-      "confidence": 30,
+      "confidence": 60,
       "status": "dead",
       "verification_status": "unverified",
       "verification_method": null,
       "proof": [],
       "last_verified_success": null,
-      "fail_streak": 7,
+      "fail_streak": 8,
       "evidence": [
         {
           "kind": "github_hit",
           "detail": "repo: escapeboy/ai-prompts",
           "url": "https://github.com/escapeboy/ai-prompts"
+        },
+        {
+          "kind": "github_hit",
+          "detail": "repo: escapeboy/claude-code-kit",
+          "url": "https://github.com/escapeboy/claude-code-kit"
         }
       ],
-      "last_checked": "2026-05-10T06:26:00.047Z",
+      "last_checked": "2026-11-30T13:51:11.746Z",
       "last_seen": "2026-04-10T05:41:05.026Z",
       "sponsored": false,
       "verification_available": true
